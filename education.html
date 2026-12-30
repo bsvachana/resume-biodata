@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- REPLACE: Your name -->
+  <title>Education — VACHANA B S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Shared Navigation Header (same on every page) -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <!-- REPLACE: Your name -->
+        <span>VACHANA B S</span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        &#9776; Menu
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="education.html" class="active" aria-current="page">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Academic Qualifications</h1>
+        <p>Overview of degrees, institutions, passing years, and scores.</p>
+      </div>
+
+      <!-- Education Table Card -->
+      <section class="card" aria-label="Educational qualifications table">
+        <div class="table-wrapper">
+          <table class="data-table edu-table">
+            <caption class="sr-only">Educational Qualifications</caption>
+            <thead>
+              <tr>
+                <th scope="col">Qualification</th>
+                <th scope="col">Institution / Board</th>
+                <th scope="col">Year</th>
+                <th scope="col">Marks / CGPA</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- REPLACE: Your actual degree, college, years, and marks -->
+              <tr>
+                <td><strong>B.Tech in Computer Science</strong></td>
+                <td>PES Institute of Technology and Management</td>
+                <td>2024 &ndash; 2028</td>
+                <td>8.6 CGPA (upto Sem 4)</td>
+                <td>Pursuing (Sem 5)</td>
+              </tr>
+              <tr>
+                <td><strong>P U College</strong></td>
+                <td>Pace P U College</td>
+                <td>2023</td>
+                <td>93.2%</td>
+                <td>Completed</td>
+              </tr>
+              <tr>
+                <td><strong>School/ 10th</strong></td>
+                <td>Sunrise Public School</td>
+                <td>2021</td>
+                <td>91.4%</td>
+                <td>Completed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Collapsible Coursework Card (jQuery slideToggle) -->
+      <section class="card" aria-labelledby="coursework-heading">
+        <h2 id="coursework-heading">Relevant Coursework &amp; Highlights</h2>
+        <p>Click below to view the core subjects studied during my undergraduate program.</p>
+
+        <button type="button" class="btn btn-outline btn-sm toggle-details-btn no-print"
+          data-target="#coursework-details" data-show-text="Show Coursework" data-hide-text="Hide Coursework"
+          aria-expanded="false" aria-controls="coursework-details">
+          Show Coursework
+        </button>
+
+        <div id="coursework-details" class="details-box">
+          <!-- REPLACE: Your subjects -->
+          <div class="tag-list">
+            <span class="tag">Web Technology</span>
+            <span class="tag">Data Structures &amp; Algorithms</span>
+            <span class="tag">Database Management Systems</span>
+            <span class="tag">Object-Oriented Programming</span>
+            <span class="tag">Operating Systems</span>
+            <span class="tag">Computer Networks</span>
+          </div>
+          <ul class="achievements-list" style="margin-top: 1rem;">
+            <li>Consistently maintained above 8.0 CGPA across semesters.</li>
+            <li>Active participant in weekly Web Development Lab workshops.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- REPLACE: Your name -->
+      <p>&copy; <span id="current-year">2026</span> VACHANA B S &bull; Web Technology Lab Assignment</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

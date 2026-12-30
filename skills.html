@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- REPLACE: Your name -->
+  <title>Skills — VACHANA B S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Shared Navigation Header (same on every page) -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <!-- REPLACE: Your name -->
+        <span>VACHANA B S</span>
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        &#9776; Menu
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html" class="active" aria-current="page">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Technical &amp; Soft Skills</h1>
+        <p>Core technologies I work with and interpersonal strengths.</p>
+      </div>
+
+      <!-- Simple jQuery Filter Controls -->
+      <div class="filter-bar no-print" role="group" aria-label="Filter skills by category">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+          All Skills
+        </button>
+        <button type="button" class="filter-btn" data-filter="technical" aria-pressed="false">
+          Technical
+        </button>
+        <button type="button" class="filter-btn" data-filter="soft" aria-pressed="false">
+          Soft Skills
+        </button>
+      </div>
+
+      <!-- Technical Skills Section -->
+      <section class="card skill-section" data-category="technical" aria-labelledby="tech-heading">
+        <h2 id="tech-heading">Technical Skills</h2>
+
+        <!-- REPLACE: Adjust skill names and bar percentages to match your level -->
+        <div class="skills-grid">
+          <div>
+            <h3>Web Technologies</h3>
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>HTML5</span>
+                <span class="skill-level-text">90%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-label="HTML5 skill level" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>CSS3 &amp; Responsive Design</span>
+                <span class="skill-level-text">85%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-label="CSS3 skill level" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>JavaScript &amp; jQuery</span>
+                <span class="skill-level-text">75%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-label="JavaScript and jQuery skill level" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" style="width: 75%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3>Programming Languages</h3>
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>C / C++</span>
+                <span class="skill-level-text">80%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-label="C and C++ skill level" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" style="width: 80%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>Java</span>
+                <span class="skill-level-text">70%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-label="Java skill level" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" style="width: 70%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-label">
+                <span>Python</span>
+                <span class="skill-level-text">75%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-label="Python skill level" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                <div class="skill-fill" style="width: 75%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 1.5rem;">Tools &amp; Databases</h3>
+        <!-- REPLACE: Your tools -->
+        <div class="tag-list">
+          <span class="tag tag-teal">Git &amp; GitHub</span>
+          <span class="tag tag-teal">VS Code</span>
+          <span class="tag tag-teal">SQL / MySQL</span>
+          <span class="tag tag-teal">GitHub Pages</span>
+          <span class="tag tag-teal">Chrome DevTools</span>
+        </div>
+      </section>
+
+      <!-- Soft Skills Section -->
+      <section class="card skill-section" data-category="soft" aria-labelledby="soft-heading">
+        <h2 id="soft-heading">Soft Skills</h2>
+        <!-- REPLACE: Your interpersonal strengths -->
+        <div class="soft-skills-grid">
+          <div class="soft-skill-box">
+            <h3>Communication</h3>
+            <p>Able to explain technical concepts clearly during presentations and lab vivas.</p>
+          </div>
+          <div class="soft-skill-box">
+            <h3>Teamwork</h3>
+            <p>Experienced collaborating on group mini-projects using shared Git repositories.</p>
+          </div>
+          <div class="soft-skill-box">
+            <h3>Problem Solving</h3>
+            <p>Breaks complex bugs and assignments into smaller, testable steps.</p>
+          </div>
+          <div class="soft-skill-box">
+            <h3>Time Management</h3>
+            <p>Balances coursework, lab submissions, and self-learning consistently.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- REPLACE: Your name -->
+      <p>&copy; <span id="current-year">2026</span> VACHANA B S &bull; Web Technology Lab Assignment</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

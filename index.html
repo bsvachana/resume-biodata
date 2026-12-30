@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- REPLACE: Your name in the page title -->
+  <title>VACHANA B S — Resume &amp; Bio-data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Shared Navigation Header (same on every page) -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <!-- REPLACE: Your name -->
+        <span>VACHANA B S</span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        &#9776; Menu
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Hero Introduction Card -->
+      <section class="card hero-card" aria-label="Introduction">
+        <!-- REPLACE: Swap images/profile.svg with your own photo (e.g., images/photo.jpg) -->
+        <img src="images/profile.svg" alt="Profile photo of VACHANA B S" class="profile-photo" width="168" height="168">
+
+        <div class="hero-text">
+          <!-- REPLACE: Your course and semester -->
+          <span class="hero-badge">B.Tech Computer Science &bull; Semester 5</span>
+          <!-- REPLACE: Your full name -->
+          <h1>VACHANA B S</h1>
+          <!-- REPLACE: Your college name -->
+          <p class="hero-subtitle">Student at PES Institute of Technology and Management</p>
+          <!-- REPLACE: Your short introduction -->
+          <p>
+            Hello! I am an undergraduate computer science student with a strong interest in
+            web development, clean user interfaces, and problem solving. This multi-page site
+            presents my resume, academic background, bio-data, skills, and project work.
+          </p>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">View Projects</a>
+            <a href="contact.html" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Career Objective Section -->
+      <section class="card" aria-labelledby="objective-heading">
+        <h2 id="objective-heading">Career Objective</h2>
+        <!-- REPLACE: Your career objective -->
+        <p>
+          To secure a challenging internship or entry-level opportunity in software and web
+          development where I can apply my knowledge of HTML, CSS, JavaScript, and core
+          programming fundamentals, contribute to meaningful projects, and continue learning
+          modern engineering practices from experienced mentors.
+        </p>
+      </section>
+
+      <!-- Quick Links to Other Pages -->
+      <section aria-labelledby="explore-heading">
+        <h2 id="explore-heading">Explore My Profile</h2>
+        <div class="quick-links-grid">
+          <a href="biodata.html" class="quick-link-card">
+            <h3>Bio-data</h3>
+            <p>Personal details, languages known, hobbies, and declaration.</p>
+          </a>
+          <a href="education.html" class="quick-link-card">
+            <h3>Education</h3>
+            <p>Academic qualifications, passing years, marks, and coursework.</p>
+          </a>
+          <a href="skills.html" class="quick-link-card">
+            <h3>Skills</h3>
+            <p>Technical languages, web technologies, tools, and soft skills.</p>
+          </a>
+          <a href="projects.html" class="quick-link-card">
+            <h3>Projects</h3>
+            <p>Academic mini-projects, key features, and achievements.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- REPLACE: Your name -->
+      <p>&copy; <span id="current-year">2026</span> VACHANA B S &bull; Web Technology Lab Assignment</p>
+    </div>
+  </footer>
+
+  <!-- jQuery from CDN (only external dependency) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Shared custom JavaScript & jQuery effects -->
+  <script src="script.js"></script>
+</body>
+
+</html>

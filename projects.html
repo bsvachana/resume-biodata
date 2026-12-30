@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- REPLACE: Your name -->
+  <title>Projects &amp; Achievements — VACHANA B S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Shared Navigation Header (same on every page) -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <!-- REPLACE: Your name -->
+        <span>VACHANA B S</span>
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        &#9776; Menu
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Projects &amp; Achievements</h1>
+        <p>Selected academic projects, mini-apps, and college accomplishments.</p>
+      </div>
+
+      <!-- Project 1 -->
+      <!-- REPLACE: Your first project -->
+      <article class="card project-card">
+        <div class="project-meta">
+          <h2>Personal Resume &amp; Bio-data Website</h2>
+          <span class="project-year">2026</span>
+        </div>
+        <p>
+          A responsive 6-page static portfolio website built for the Web Technology Lab
+          assignment with shared styling, jQuery effects, and client-side form validation.
+        </p>
+        <div class="tag-list" style="margin-bottom: 1rem;">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">jQuery</span>
+        </div>
+        <button
+          type="button"
+          class="btn btn-outline btn-sm toggle-details-btn no-print"
+          data-target="#project-1-details"
+          data-show-text="Show Details"
+          data-hide-text="Hide Details"
+          aria-expanded="false"
+          aria-controls="project-1-details"
+        >
+          Show Details
+        </button>
+
+        <div id="project-1-details" class="details-box">
+          <strong>Key Features &amp; Learnings:</strong>
+          <ul>
+            <li>Shared navigation bar with automatic active-page highlighting.</li>
+            <li>Mobile-friendly tables and collapsible hamburger menu.</li>
+            <li>jQuery fade-in, slideToggle, and category filter interactions.</li>
+            <li>Hosted with relative paths so it deploys cleanly on GitHub Pages.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <!-- REPLACE: Your second project -->
+      <article class="card project-card">
+        <div class="project-meta">
+          <h2>Student Task &amp; Assignment Tracker</h2>
+          <span class="project-year">2025</span>
+        </div>
+        <p>
+          A lightweight browser-based to-do app that lets students add subjects, track lab
+          deadlines, and mark assignments complete without losing data on refresh.
+        </p>
+        <div class="tag-list" style="margin-bottom: 1rem;">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">localStorage</span>
+        </div>
+        <button
+          type="button"
+          class="btn btn-outline btn-sm toggle-details-btn no-print"
+          data-target="#project-2-details"
+          data-show-text="Show Details"
+          data-hide-text="Hide Details"
+          aria-expanded="false"
+          aria-controls="project-2-details"
+        >
+          Show Details
+        </button>
+
+        <div id="project-2-details" class="details-box">
+          <strong>Key Features &amp; Learnings:</strong>
+          <ul>
+            <li>Add, filter, complete, and delete assignment tasks dynamically.</li>
+            <li>Persisted task state locally using the Web Storage API.</li>
+            <li>Practiced DOM manipulation and clean event handling.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <!-- REPLACE: Your third project -->
+      <article class="card project-card">
+        <div class="project-meta">
+          <h2>College Event Registration Page</h2>
+          <span class="project-year">2025</span>
+        </div>
+        <p>
+          A clean landing page and validated registration form designed for the annual
+          department coding quiz and seminar series.
+        </p>
+        <div class="tag-list" style="margin-bottom: 1rem;">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS Grid</span>
+          <span class="tag">Form Validation</span>
+        </div>
+        <button
+          type="button"
+          class="btn btn-outline btn-sm toggle-details-btn no-print"
+          data-target="#project-3-details"
+          data-show-text="Show Details"
+          data-hide-text="Hide Details"
+          aria-expanded="false"
+          aria-controls="project-3-details"
+        >
+          Show Details
+        </button>
+
+        <div id="project-3-details" class="details-box">
+          <strong>Key Features &amp; Learnings:</strong>
+          <ul>
+            <li>Event schedule table with mobile horizontal scroll support.</li>
+            <li>Client-side validation for email, roll number, and team size.</li>
+            <li>Designed clear visual hierarchy for quick scanning on phones.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Achievements & Certifications -->
+      <section class="card" aria-labelledby="achievements-heading">
+        <h2 id="achievements-heading">Achievements &amp; Certifications</h2>
+        <!-- REPLACE: Your achievements and certificates -->
+        <ul class="achievements-list">
+          <li><strong>Runner-up, Inter-College Web Design Challenge</strong> (2025) &mdash; Built a responsive landing page in 3 hours.</li>
+          <li><strong>Completed Responsive Web Design Course</strong> (2025) &mdash; Self-paced certification covering HTML5 and CSS3 layouts.</li>
+          <li><strong>Member, College Coding Club</strong> (2024 &ndash; Present) &mdash; Assisted juniors during introductory HTML/CSS sessions.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- REPLACE: Your name -->
+      <p>&copy; <span id="current-year">2026</span> VACHANA B S &bull; Web Technology Lab Assignment</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

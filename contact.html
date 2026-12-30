@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- REPLACE: Your name -->
+  <title>Contact — VACHANA B S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Shared Navigation Header (same on every page) -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <!-- REPLACE: Your name -->
+        <span>VACHANA B S</span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        &#9776; Menu
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Contact Me</h1>
+        <p>Only share details you are comfortable making public on GitHub Pages.</p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Public Contact Details -->
+        <section class="card" aria-labelledby="contact-info-heading">
+          <h2 id="contact-info-heading">Public Details</h2>
+
+          <!-- REPLACE: Update only with details you want public -->
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <a href="mailto:bsvachana27@gmail.com">bsvachana27@gmail.com</a>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Location</span>
+            <span>shivamogga,karnataka, India</span>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">
+              https://github.com/bsvachana
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer">
+              https://www.linkedin.com/in/vachana-bs27
+            </a>
+          </div>
+        </section>
+
+        <!-- Contact Form with JavaScript Validation -->
+        <section class="card" aria-labelledby="contact-form-heading">
+          <h2 id="contact-form-heading">Send a Message</h2>
+
+          <!-- novalidate lets our custom JavaScript validation run consistently -->
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name"
+                autocomplete="name">
+              <span id="name-error" class="error-message" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com"
+                autocomplete="email">
+              <span id="email-error" class="error-message" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <input type="text" id="subject" name="subject" class="form-control" placeholder="Reason for reaching out">
+              <span id="subject-error" class="error-message" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" class="form-control" rows="5"
+                placeholder="Write at least 10 characters..."></textarea>
+              <span id="message-error" class="error-message" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+
+            <div id="form-success" class="form-success" role="status" aria-live="polite"></div>
+
+            <p class="form-note">
+              Note: This is a static front-end site without a backend server, so form
+              submission validates your input and shows a confirmation message locally.
+            </p>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <button type="button" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- REPLACE: Your name -->
+      <p>&copy; <span id="current-year">2026</span> VACHANA B S &bull; Web Technology Lab Assignment</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

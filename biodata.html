@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- REPLACE: Your name -->
+  <title>Bio-data — VACHANA B S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Shared Navigation Header (same on every page) -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <!-- REPLACE: Your name -->
+        <span>VACHANA B S</span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        &#9776; Menu
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html" class="active" aria-current="page">Bio-data</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Personal Bio-data</h1>
+        <p>Summary of personal details in a clean, print-friendly format.</p>
+      </div>
+
+      <!-- Bio-data Table Card -->
+      <section class="card" aria-label="Personal details table">
+        <div class="table-wrapper">
+          <table class="data-table biodata-table">
+            <caption class="sr-only">Personal Bio-data Details</caption>
+            <tbody>
+              <!-- REPLACE: Update every value below with details you are comfortable sharing -->
+              <tr>
+                <th scope="row">Full Name</th>
+                <td>VACHANA B S</td>
+              </tr>
+
+              <tr>
+                <th scope="row">Date of Birth</th>
+                <td>27 july 2005</td>
+              </tr>
+              <tr>
+                <th scope="row">Gender</th>
+                <td>female</td>
+              </tr>
+              <tr>
+                <th scope="row">Nationality</th>
+                <td>Indian</td>
+              </tr>
+
+              <tr>
+                <th scope="row">Languages Known</th>
+                <td>English, Hindi,kannada</td>
+              </tr>
+
+              <tr>
+                <th scope="row">Public Email</th>
+                <td><a href="mailto:bsvachana27@gmail.com">bsvachana27@gmail.com</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Course &amp; College</th>
+                <td>B.Tech Computer Science, Semester 5 &mdash; PES Institute of Technology and Management</td>
+              </tr>
+              <tr>
+                <th scope="row">Hobbies &amp; Interests</th>
+                <td>Web design, coding puzzles, badminton, reading tech blogs</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="hero-actions no-print">
+          <button type="button" class="btn btn-outline btn-sm toggle-details-btn" data-target="#biodata-declaration"
+            data-show-text="Show Declaration" data-hide-text="Hide Declaration" aria-expanded="false"
+            aria-controls="biodata-declaration">
+            Show Declaration
+          </button>
+          <button type="button" class="btn btn-primary btn-sm" onclick="window.print()">
+            Print Bio-data
+          </button>
+        </div>
+
+        <!-- Collapsible Declaration Section (toggled by jQuery) -->
+        <div id="biodata-declaration" class="details-box">
+          <h2>Declaration</h2>
+          <p class="declaration-note">
+            I hereby declare that the information provided above is true and accurate to the
+            best of my knowledge and belief.
+          </p>
+          <div class="signature-row">
+            <!-- REPLACE: Place and your name -->
+            <span><strong>Place:</strong> shivamogga</span>
+            <span><strong>Name:</strong> VACHANA B S</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" id="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- REPLACE: Your name -->
+      <p>&copy; <span id="current-year">2026</span> VACHANA B S &bull; Web Technology Lab Assignment</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
